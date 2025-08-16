@@ -1,0 +1,20 @@
+package charan;
+import java.util.Scanner;
+
+public class Fibanocci {
+
+	public static void main(String[] args) {
+
+		Scanner sc= new Scanner(System.in);
+		System.out.println("Enter value of n:");
+		int n=sc.nextInt();
+		
+		int num=0;
+		
+		for(int i=0;i<n;i++)
+		{
+				System.out.println(num);
+		}
+		//wrong at the moment
+	}
+}
